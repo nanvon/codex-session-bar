@@ -1,0 +1,6 @@
+{
+  "_说明": "每百万 token 的美元单价：input 未缓存输入、cacheRead 缓存命中输入、output 输出（含推理）。键可写完整模型名（如 provider/model-name），也可去掉代理前缀，大小写不敏感。这里没有的模型去掉前缀后查 cc-bar 的官方价格表，都查不到显示 $-。改完保存即生效。",
+  "_来源": "deepseek-v4.1-flash 两项暂按 DeepSeek 官方 deepseek-v4-flash 价格填写（cc-bar 价格表 2026-12-03），请按代理平台实际计费修改。",
+  "deepseek-v4.1-flash": { "input": 0.3, "cacheRead": 0.006, "output": 1.2 },
+  "deepseek-v4.1-flash-1017-max": { "input": 0.3, "cacheRead": 0.006, "output": 1.2 }
+}
